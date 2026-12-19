@@ -1,0 +1,7 @@
+{
+  "name": "agy-lucid-studio",
+  "displayName": "AGY Lucid Studio",
+  "version": "1.0.0",
+  "description": "极简全画布动态视频/图片壁纸、Liquid Glass SVG 液态玻璃折射、左下角上下文/速率/配额状态卡，以及 4 视图 Token 与费用监控台。",
+  "logo": "assets/logo.svg"
+}
