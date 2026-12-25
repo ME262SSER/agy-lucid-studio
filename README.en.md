@@ -28,21 +28,19 @@ A minimalist full-canvas live video & static image wallpaper plugin for **Google
 
 ## Preview
 
-> Screenshots and demo GIFs will be placed in `docs/assets/` (no copyrighted third-party wallpaper videos are bundled in this repository).
+> Demo wallpapers shown in these screenshots are for UI preview only and are not bundled in this repository.
 
-<!--
-### 1. Main UI (Live Wallpaper + Liquid Glass + Status Dock)
-![Main UI](./docs/assets/preview-main.png)
+### 1. Main UI (Snowy Forest Live Wallpaper + Liquid Glass Composer)
+![Main UI - Snowy Forest](./docs/assets/preview-home-snow.jpg)
 
-### 2. Quick Studio Popover
-![Quick Studio Popover](./docs/assets/preview-popover.png)
+### 2. Main UI (Misty Grass Live Wallpaper)
+![Main UI - Misty Grass](./docs/assets/preview-home-grass.jpg)
 
 ### 3. 4-View Token & Cost Monitor Dashboard
-![Monitor Dashboard](./docs/assets/preview-monitor.png)
+![Monitor Dashboard](./docs/assets/preview-monitor.jpg)
 
-### 4. Translucent Live Settings Preview
-![Settings Live Preview](./docs/assets/preview-settings.png)
--->
+### 4. Native Settings Gallery & Translucent Live Preview
+![Settings Live Preview](./docs/assets/preview-settings.jpg)
 
 ---
 

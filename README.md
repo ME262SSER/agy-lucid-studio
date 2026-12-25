@@ -28,21 +28,19 @@
 
 ## 效果预览
 
-> 实机截图与演示动图将存放在 `docs/assets/` 目录（本仓库不包含任何第三方受版权保护的壁纸视频素材）。
+> 演示壁纸仅用于界面效果展示，本仓库不包含任何第三方受版权保护的壁纸视频素材。
 
-<!--
-### 1. 主界面（动态壁纸 + 液态玻璃 + 左下角状态卡）
-![Main UI](./docs/assets/preview-main.png)
+### 1. 主界面（雪林动态壁纸 + 液态玻璃输入框）
+![Main UI - Snowy Forest](./docs/assets/preview-home-snow.jpg)
 
-### 2. 快捷控制台弹窗
-![Quick Studio Popover](./docs/assets/preview-popover.png)
+### 2. 主界面（薄雾草地动态壁纸）
+![Main UI - Misty Grass](./docs/assets/preview-home-grass.jpg)
 
 ### 3. 4 视图 Token 与费用监控台
-![Monitor Dashboard](./docs/assets/preview-monitor.png)
+![Monitor Dashboard](./docs/assets/preview-monitor.jpg)
 
-### 4. 原生设置页实时预览
-![Settings Live Preview](./docs/assets/preview-settings.png)
--->
+### 4. 原生设置页壁纸画廊与半透明实时预览
+![Settings Live Preview](./docs/assets/preview-settings.jpg)
 
 ---
 
