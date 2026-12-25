@@ -3,11 +3,14 @@
 简体中文 | [English](./README.en.md)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Sister Project: dsh-lucid-studio](https://img.shields.io/badge/Sister%20Project-dsh--video--theme-0ea5e9)](https://github.com/ME262SSER/dsh-lucid-studio)
+[![Sister Project: dsh-lucid-studio](https://img.shields.io/badge/Sister%20Project-dsh--lucid--studio-0ea5e9)](https://github.com/ME262SSER/dsh-lucid-studio)
 
 极简全画布动态视频 / 静态图片壁纸插件，适用于 **Google Antigravity 2.x** 桌面端。融合 **Liquid Glass SVG 液态玻璃折射**、**左下角上下文 / 速率 / 配额状态卡** 与 **4 视图 Token 与费用监控台**，无需修改官方安装包或 `app.asar`。
 
 > 姊妹项目：如果你同时使用 **DeepSeek Harness Desktop**，欢迎查看视觉与交互 100% 对齐的 **[dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio)**。
+
+> [!IMPORTANT]
+> **使用建议（推荐深色模式）**：当前版本（v1.0.0）的**浅色模式（Light Mode）**适配尚不完善、观感不佳（姊妹项目 `dsh-lucid-studio` 尤为明显）。**强烈建议开启夜间 / 深色模式（Dark Mode）使用**，以获得最佳液态玻璃与监控台体验。
 
 ---
 
@@ -15,7 +18,7 @@
 
 - **零破坏原生插件架构**：以标准 Antigravity 插件 + 本地 Sidecar（Node.js）与回环 CDP 注入运行，完全不改动官方二进制文件与 `app.asar`。
 - **全画布动态视频 / 图片壁纸**：内置本地回环 HTTP `206 Partial Content` 字节范围流式媒体服务，支持 `.mp4`、`.webm`、`.mov`、`.m4v` 与 `.png`、`.jpg`、`.jpeg`、`.webp`、`.gif`、`.avif`，并提供 16:9 缩略图画廊、拖拽/多选导入、下一张/随机切换、启动/定时自动轮播及可选 `ffmpeg` 1080p30 转码。
-- **Liquid Glass SVG 液态玻璃光学质感**：使用 Chromium 原生 SVG `feDisplacementMap` 滤镜实现边缘折射、镜面高光与斜向反光；仅在静态侧栏与底部输入框启用磨砂玻璃，滚动消息流与代码块保持无模糊锐利渲染，自动适配浅色 / 深色双模式。
+- **Liquid Glass SVG 液态玻璃光学质感**：使用 Chromium 原生 SVG `feDisplacementMap` 滤镜实现边缘折射、镜面高光与斜向反光；仅在静态侧栏与底部输入框启用磨砂玻璃，滚动消息流与代码块保持无模糊锐利渲染，针对夜间 / 深色模式深度调校（浅色模式尚在完善中）。
 - **播放与画面实时微调**：支持倍速（`0.25x` – `2.00x`）、定格画面、静音与音量调节，以及亮度、对比度、饱和度、焦点位置（`X / Y`）与缩放比例（`mediaScale`），可在设置面板中半透明实时预览。
 - **左下角状态卡 + 快捷控制台**：显示当前会话上下文占用百分比、自动压缩阈值滑块、一键压缩、纯流式解码速率（`tok/s`）与模型配额重置倒计时；支持折叠为单行胶囊，点击表盘按钮弹出液态玻璃快捷控制台（切壁纸、定格、静音、调模糊/压暗、看今日用量、直达监控台与设置）。
 - **4 视图 Token 与费用监控台**：包含「总览」「调用明细」「工具与耗时」「全部会话」四个视图，支持今日 / 近 7 天 / 近 30 天 / 全部时间范围及 **美元（`$`）/ 人民币（`¥`）** 一键切换。数据来自本地只读 SQLite 会话日志。

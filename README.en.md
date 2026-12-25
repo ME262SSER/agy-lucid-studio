@@ -3,11 +3,14 @@
 [简体中文](./README.md) | English
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Sister Project: dsh-lucid-studio](https://img.shields.io/badge/Sister%20Project-dsh--video--theme-0ea5e9)](https://github.com/ME262SSER/dsh-lucid-studio)
+[![Sister Project: dsh-lucid-studio](https://img.shields.io/badge/Sister%20Project-dsh--lucid--studio-0ea5e9)](https://github.com/ME262SSER/dsh-lucid-studio)
 
 A minimalist full-canvas live video & static image wallpaper plugin for **Google Antigravity 2.x** desktop. Combines **Chromium SVG Liquid Glass optics**, a **bottom-left Context / Speed / Quota status dock**, and a **4-view Token & Cost Monitor Dashboard** — with zero modifications to `app.asar` or official binaries.
 
 > Sister project: If you also use **DeepSeek Harness Desktop**, check out **[dsh-lucid-studio](https://github.com/ME262SSER/dsh-lucid-studio)** for a matching UI and shared wallpaper library.
+
+> [!IMPORTANT]
+> **Dark Mode Recommended**: Light Mode in `v1.0.0` is still rough and not recommended (especially in the sister project `dsh-lucid-studio`). **Please enable Dark Mode** for the best Liquid Glass optics and readability.
 
 ---
 
@@ -15,7 +18,7 @@ A minimalist full-canvas live video & static image wallpaper plugin for **Google
 
 - **Non-Intrusive Native Plugin**: Runs as a standard Antigravity plugin with a local Node.js Sidecar and loopback CDP bridge — official binaries and `app.asar` remain untouched.
 - **Full-Canvas Video & Image Wallpapers**: Localhost HTTP `206 Partial Content` byte-range streamer supporting `.mp4`, `.webm`, `.mov`, `.m4v`, and `.png`, `.jpg`, `.jpeg`, `.webp`, `.gif`, `.avif`. Includes a 16:9 gallery switcher, drag-and-drop / multi-file import, next/random switch, startup/timed auto-rotation, and optional `ffmpeg` 1080p30 transcoding.
-- **Liquid Glass SVG Optics**: Chromium SVG `feDisplacementMap` edge refraction, specular bevel highlights, and diagonal sheen. Static blur applies only to the sidebar and composer so scrolling chat messages and code blocks stay razor-sharp in both Light and Dark modes.
+- **Liquid Glass SVG Optics**: Chromium SVG `feDisplacementMap` edge refraction, specular bevel highlights, and diagonal sheen. Static blur applies only to the sidebar and composer so scrolling chat messages and code blocks stay razor-sharp tuned primarily for Dark Mode (Light Mode polish is still in progress).
 - **Live Playback, Grading & Framing**: Tune playback speed (`0.25x` – `2.00x`), pause/freeze frame, mute & volume, brightness/contrast/saturation, focal point (`posX` / `posY`), and zoom scale (`mediaScale`) with translucent live preview inside Settings.
 - **Bottom-Left Status Dock + Quick Studio Popover**: Displays context occupancy %, draggable auto-compact threshold, one-click compact, streaming decode speed (`tok/s`), and model quota reset countdowns. Collapses into a compact single-line pill and opens a Liquid Glass Quick Studio popover from the gauge icon.
 - **4-View Token & Cost Monitor Dashboard**: Overview, Request Logs (with speed & TTFT), Tools & Timing, and All Sessions — supporting Today / 7d / 30d / All ranges and one-click **USD (`$`) / CNY (`¥`)** currency switching, powered by local read-only SQLite session logs.
