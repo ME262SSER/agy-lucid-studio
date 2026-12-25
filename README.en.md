@@ -30,6 +30,9 @@ A minimalist full-canvas live video & static image wallpaper plugin for **Google
 
 > Demo wallpapers shown in these screenshots are for UI preview only and are not bundled in this repository.
 
+### Live Demo (Snowy Wallpaper + Liquid Glass Sidebar + Collapsible Status Dock)
+![Live Demo](./docs/assets/preview-demo.webp)
+
 ### 1. Main UI (Snowy Forest Live Wallpaper + Liquid Glass Composer)
 ![Main UI - Snowy Forest](./docs/assets/preview-home-snow.jpg)
 
